@@ -1,0 +1,28 @@
+C:\Users\ADMIN\Desktop\Clases-POO\Ejercicios\EjercicioPizzeria\EjercicioPizzeria\bin\Debug\net8.0\EjercicioPizzeria.exe
+C:\Users\ADMIN\Desktop\Clases-POO\Ejercicios\EjercicioPizzeria\EjercicioPizzeria\bin\Debug\net8.0\EjercicioPizzeria.deps.json
+C:\Users\ADMIN\Desktop\Clases-POO\Ejercicios\EjercicioPizzeria\EjercicioPizzeria\bin\Debug\net8.0\EjercicioPizzeria.runtimeconfig.json
+C:\Users\ADMIN\Desktop\Clases-POO\Ejercicios\EjercicioPizzeria\EjercicioPizzeria\bin\Debug\net8.0\EjercicioPizzeria.dll
+C:\Users\ADMIN\Desktop\Clases-POO\Ejercicios\EjercicioPizzeria\EjercicioPizzeria\bin\Debug\net8.0\EjercicioPizzeria.pdb
+C:\Users\ADMIN\Desktop\Clases-POO\Ejercicios\EjercicioPizzeria\EjercicioPizzeria\obj\Debug\net8.0\EjercicioPizzeria.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ADMIN\Desktop\Clases-POO\Ejercicios\EjercicioPizzeria\EjercicioPizzeria\obj\Debug\net8.0\EjercicioPizzeria.AssemblyInfoInputs.cache
+C:\Users\ADMIN\Desktop\Clases-POO\Ejercicios\EjercicioPizzeria\EjercicioPizzeria\obj\Debug\net8.0\EjercicioPizzeria.AssemblyInfo.cs
+C:\Users\ADMIN\Desktop\Clases-POO\Ejercicios\EjercicioPizzeria\EjercicioPizzeria\obj\Debug\net8.0\EjercicioPizzeria.csproj.CoreCompileInputs.cache
+C:\Users\ADMIN\Desktop\Clases-POO\Ejercicios\EjercicioPizzeria\EjercicioPizzeria\obj\Debug\net8.0\EjercicioPizzeria.dll
+C:\Users\ADMIN\Desktop\Clases-POO\Ejercicios\EjercicioPizzeria\EjercicioPizzeria\obj\Debug\net8.0\refint\EjercicioPizzeria.dll
+C:\Users\ADMIN\Desktop\Clases-POO\Ejercicios\EjercicioPizzeria\EjercicioPizzeria\obj\Debug\net8.0\EjercicioPizzeria.pdb
+C:\Users\ADMIN\Desktop\Clases-POO\Ejercicios\EjercicioPizzeria\EjercicioPizzeria\obj\Debug\net8.0\EjercicioPizzeria.genruntimeconfig.cache
+C:\Users\ADMIN\Desktop\Clases-POO\Ejercicios\EjercicioPizzeria\EjercicioPizzeria\obj\Debug\net8.0\ref\EjercicioPizzeria.dll
+C:\Users\pablo\OneDrive\Escritorio\tech upb\OPP\EjercicioPizzeria\EjercicioPizzeria\bin\Debug\net8.0\EjercicioPizzeria.exe
+C:\Users\pablo\OneDrive\Escritorio\tech upb\OPP\EjercicioPizzeria\EjercicioPizzeria\bin\Debug\net8.0\EjercicioPizzeria.deps.json
+C:\Users\pablo\OneDrive\Escritorio\tech upb\OPP\EjercicioPizzeria\EjercicioPizzeria\bin\Debug\net8.0\EjercicioPizzeria.runtimeconfig.json
+C:\Users\pablo\OneDrive\Escritorio\tech upb\OPP\EjercicioPizzeria\EjercicioPizzeria\bin\Debug\net8.0\EjercicioPizzeria.dll
+C:\Users\pablo\OneDrive\Escritorio\tech upb\OPP\EjercicioPizzeria\EjercicioPizzeria\bin\Debug\net8.0\EjercicioPizzeria.pdb
+C:\Users\pablo\OneDrive\Escritorio\tech upb\OPP\EjercicioPizzeria\EjercicioPizzeria\obj\Debug\net8.0\EjercicioPizzeria.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\pablo\OneDrive\Escritorio\tech upb\OPP\EjercicioPizzeria\EjercicioPizzeria\obj\Debug\net8.0\EjercicioPizzeria.AssemblyInfoInputs.cache
+C:\Users\pablo\OneDrive\Escritorio\tech upb\OPP\EjercicioPizzeria\EjercicioPizzeria\obj\Debug\net8.0\EjercicioPizzeria.AssemblyInfo.cs
+C:\Users\pablo\OneDrive\Escritorio\tech upb\OPP\EjercicioPizzeria\EjercicioPizzeria\obj\Debug\net8.0\EjercicioPizzeria.csproj.CoreCompileInputs.cache
+C:\Users\pablo\OneDrive\Escritorio\tech upb\OPP\EjercicioPizzeria\EjercicioPizzeria\obj\Debug\net8.0\EjercicioPizzeria.dll
+C:\Users\pablo\OneDrive\Escritorio\tech upb\OPP\EjercicioPizzeria\EjercicioPizzeria\obj\Debug\net8.0\refint\EjercicioPizzeria.dll
+C:\Users\pablo\OneDrive\Escritorio\tech upb\OPP\EjercicioPizzeria\EjercicioPizzeria\obj\Debug\net8.0\EjercicioPizzeria.pdb
+C:\Users\pablo\OneDrive\Escritorio\tech upb\OPP\EjercicioPizzeria\EjercicioPizzeria\obj\Debug\net8.0\EjercicioPizzeria.genruntimeconfig.cache
+C:\Users\pablo\OneDrive\Escritorio\tech upb\OPP\EjercicioPizzeria\EjercicioPizzeria\obj\Debug\net8.0\ref\EjercicioPizzeria.dll
